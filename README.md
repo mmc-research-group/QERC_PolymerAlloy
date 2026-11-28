@@ -2,17 +2,14 @@
 This is the repository for the phase classification of polymer alloy microstructure using Quantum Extreme Reservoir Computing (QERC).
 
 ## File description
-```qerc.ipynb``` : 
+```qerc.ipynb``` : This program performs phase classification of a sample dataset (microstructure of polymer alloys) using QERC.
 
 ## Datasets description
-This program uses a dataset located in the ```train_val_test``` directory.
+This program uses a dataset located in the ```numpy_data``` directory.
 The dataset consists of microstructure images (.npy) and their corresponding label (.npy).
-
 - The microstructure images were generated using the self-consistent field theory (SCFT) simulation.
-
-**Note:**  
-The dataset included in this repository is provided as an example for demonstration purposes.
-The results reported in the related scientific publication [(arXiv 2026)](https://doi.org/10.48550/arXiv.2601.02150) were obtained using a larger dataset than the one included here.
+- The labels of the microstructures are determined by the parameters *f* and *χ*, as specified in the SCFT simulation.
+- The parameters *f* and *χ* which are used to visualize the results as phase diagrams, are also included in the ```numpy_data``` directory as NumPy files.
 
 ## Versoins (tested)
 - Python 3.12.12
@@ -22,9 +19,6 @@ The results reported in the related scientific publication [(arXiv 2026)](https:
 - Tensorflow 2.20.0
 - Qiskit 2.3.0
 - Qiskit_aer 0.17.2
-
-## Conditions (tested)
-- Epochs 100 
 
 ## Usage
 First, clone this repository to your local machine.
@@ -62,7 +56,7 @@ Sakurai, A., Hayashi, A., Munro, W. J., & Nemoto, K. (2025). Simple Hamiltonian 
 ```
 
 ## License
-Copyright © 2025 MMC Research Group
+Copyright © 2026 MMC Research Group
 
 Licensed under the Apache License, Version 2.0.
 See the [LICENSE](LICENSE) file for details.
